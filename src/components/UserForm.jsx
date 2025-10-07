@@ -3,13 +3,13 @@ import React, { useState } from "react";
 function UserForm({ onSubmit }) {
   const [name, setName] = useState("");
   const [age, setAge] = useState("");
-  const [sex, setSex] = useState("");
+  const [Gender, setGender] = useState("");
   const [dob, setDob] = useState("");
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (name && age && sex && dob) {
-      onSubmit({ name, age, sex, dob });
+    if (name && age && Gender && dob) {
+      onSubmit({ name, age, Gender, dob });
     } else {
       alert("Please fill all fields");
     }
@@ -30,8 +30,8 @@ function UserForm({ onSubmit }) {
         value={age}
         onChange={(e) => setAge(e.target.value)}
       />
-      <select value={sex} onChange={(e) => setSex(e.target.value)}>
-        <option value="">Select Sex</option>
+      <select value={Gender} onChange={(e) => setGender(e.target.value)}>
+        <option value="">Select Gender</option>
         <option value="Male">Male</option>
         <option value="Female">Female</option>
         <option value="Other">Other</option>

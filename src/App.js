@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-import LoginForm from "./LoginForm";
-import UserForm from "./UserForm";
-import Success from "./Success";
+import LoginForm from "./components/LoginForm";
+import UserForm from "./components/UserForm";
+import Success from "./components/Success";
 
 function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
